@@ -126,7 +126,7 @@ contract ABCEntropyExample is IEntropyConsumer {
 | Arbitrum One | L2 | [`0x16C208E0e2B8Df76f11A7085B3e306A27455F9F9`](https://arbiscan.io/address/0x16C208E0e2B8Df76f11A7085B3e306A27455F9F9) |
 | Optimism | L2 | [`0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB`](https://explorer.optimism.io/address/0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB?tab=contract) |
 | Base | L2 | [`0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB`](https://base.blockscout.com/address/0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB?tab=contract) |
-| Binance | L2 | [`0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB`](https://bscscan.com/address/0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB#code) |
+| Binance | L1 | [`0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB`](https://bscscan.com/address/0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB#code) |
 
 ### Testnets
 | Network | Layer | Contract |
@@ -135,7 +135,7 @@ contract ABCEntropyExample is IEntropyConsumer {
 | Arbitrum | L2 | [`0x29A269640D240B4d08e74b2564832aEcA00484FC`](https://sepolia.arbiscan.io/address/0x29A269640D240B4d08e74b2564832aEcA00484FC) |
 | Optimism | L2 | [`0x16C208E0e2B8Df76f11A7085B3e306A27455F9F9`](https://testnet-explorer.optimism.io/address/0x16C208E0e2B8Df76f11A7085B3e306A27455F9F9?tab=contract) |
 | Base | L2 | [`0x16C208E0e2B8Df76f11A7085B3e306A27455F9F9`](https://base-sepolia.blockscout.com/address/0x16C208E0e2B8Df76f11A7085B3e306A27455F9F9?tab=contract) |
-| Binance | L2 | [`0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB`](https://testnet.bscscan.com/address/0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB#code) |
+| Binance | L1 | [`0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB`](https://testnet.bscscan.com/address/0x15f31ab7371C02E2a505f569Eea9057AA75CaBAB#code) |
 
 
 ## Security model
